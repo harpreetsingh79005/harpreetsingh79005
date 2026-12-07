@@ -15,7 +15,7 @@
 ## 🚀 What I'm Working On
 
 * 🔍 **YOLOv11 UROP Research Project** → Improving camouflaged object detection for military monitoring
-* 🏢 **Residential Operations Platform DBMS** → Smart system for managing residential operations
+* 🏢 **Residential Operations Platform ** → Smart system for managing residential operations
 
 <br/>
 
