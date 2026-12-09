@@ -14,7 +14,8 @@
 
 ## 🚀 What I'm Working On
 
-* 🔍 🔬 **CAM-YOLO11** — An enhanced YOLOv11 framework for military Camouflaged Object Detection (COD), integrating Deformable Attention, Frequency-Spatial Feature Fusion, Multi-Spectral Fusion, and Adaptive Focal Loss to improve detection accuracy in low-contrast environments, with Grad-CAM for model explainability.
+* 🔍 🔬 **CAM-YOLO11** — An enhanced YOLOv11 framework for military Camouflaged Object Detection (COD), integrating Deformable Attention, Frequency-Spatial Feature Fusion, Multi-Spectral
+                          Fusion, and Adaptive Focal Loss to improve detection accuracy in low-contrast environments, with Grad-CAM for model explainability.
 * 🏢 **Residential Operations Platform ** → Smart system for managing residential operations
 
 <br/>
