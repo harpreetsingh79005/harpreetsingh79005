@@ -19,6 +19,8 @@ Fusion, and Adaptive Focal Loss to improve detection accuracy in low-contrast en
 
 * 🏢 **Data Analyst Intern & AI Researcher  at ADA** → Working on data-driven insights, advanced analytics, and AI-powered research, with a focus on computer vision and intelligent detection systems.
 
+* 🤖 **AI Data Analyst Agent** → Building an intelligent AI agent to automate data analysis, generate insights, visualize trends, and support data-driven decision-making.
+
 <br/>
 
 ## 🌐 Connect with Me
