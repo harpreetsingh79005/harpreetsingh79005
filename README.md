@@ -7,7 +7,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/kKf1KtYqbgR4Adz6Qh/giphy.gif" width="100%"/>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzZwaXQxYTdqN2lpM2lsdGR0NjF5OHhpOHJpYWE1MXZwMHpqbGR4OSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zQc8STzaOlJ3q/giphy.gif" width="100%"/>
 </div>
 
 <br/>
