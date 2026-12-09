@@ -14,9 +14,10 @@
 
 ## 🚀 What I'm Working On
 
-* 🔍 🔬 **CAM-YOLO11** — An enhanced YOLOv11 framework for military Camouflaged Object Detection (COD), integrating Deformable Attention, Frequency-Spatial Feature Fusion, Multi-Spectral
-                          Fusion, and Adaptive Focal Loss to improve detection accuracy in low-contrast environments, with Grad-CAM for model explainability.
-* 🏢 **Residential Operations Platform ** → Smart system for managing residential operations
+*  🔬 **CAM-YOLO11** — An enhanced YOLOv11 framework for military Camouflaged Object Detection (COD), integrating Deformable Attention, Frequency-Spatial Feature Fusion, Multi-Spectral
+Fusion, and Adaptive Focal Loss to improve detection accuracy in low-contrast environments, with Grad-CAM for model explainability.
+
+* 🏢 **Data Analyst Intern & AI Researcher  at ADA** → Working on data-driven insights, advanced analytics, and AI-powered research, with a focus on computer vision and intelligent detection systems.
 
 <br/>
 
