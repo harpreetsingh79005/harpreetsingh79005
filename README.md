@@ -21,7 +21,6 @@ Fusion, and Adaptive Focal Loss to improve detection accuracy in low-contrast en
 
 * 🤖 **AI Data Analyst Agent** → Building an intelligent analytics agent using Python, LLMs, and n8n to automate data analysis, generate insights, and streamline workflows.
 
-
 <br/>
 
 ## 🌐 Connect with Me
