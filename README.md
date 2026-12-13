@@ -4,6 +4,7 @@
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Frontend+Developer;Data+Analyst;prompt+engineer;C%2B%2B+Programmer&font=Fira+Code&center=true&width=600&height=50&color=32CD32&vCenter=true&pause=1000&size=28" />
 </p>
 
+
 <br/>
 
 <div align="center">
